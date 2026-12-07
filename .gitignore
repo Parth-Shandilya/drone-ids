@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python & Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large datasets & model weights (remove a line if the file is < 100MB and you want to upload it)
+*.csv
+*.txt
+*.h5
+*.keras
+*.pkl
